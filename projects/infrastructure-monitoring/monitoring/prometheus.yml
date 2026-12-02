@@ -1,0 +1,14 @@
+# Example for native local processes; not live-validated.
+global:
+  scrape_interval: 5s
+  evaluation_interval: 5s
+rule_files:
+  - alerts.yml
+alerting:
+  alertmanagers:
+    - static_configs:
+        - targets: ['127.0.0.1:9093']
+scrape_configs:
+  - job_name: synthetic_it_lab
+    static_configs:
+      - targets: ['127.0.0.1:8090']

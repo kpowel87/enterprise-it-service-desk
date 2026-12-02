@@ -1,0 +1,17 @@
+groups:
+  - name: synthetic_it_lab
+    rules:
+      - alert: LabTelemetryUnavailable
+        expr: up{job="synthetic_it_lab"} == 0 or lab_agent == 0
+        for: 10s
+        labels:
+          severity: warning
+        annotations:
+          summary: "Lab telemetry unavailable"
+      - alert: LabIncidentDetected
+        expr: lab_active_incidents > 0 and lab_agent == 1
+        for: 5s
+        labels:
+          severity: warning
+        annotations:
+          summary: "Synthetic incident; inspect /incidents"

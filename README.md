@@ -1,13 +1,20 @@
-# Enterprise IT Service Desk Portfolio
+# Enterprise IT Operations & Intelligence Portfolio
 
-A personal IT support lab exploring incident triage, technical troubleshooting, ticket management, knowledge retrieval and AI-assisted workflows for a fictional remote workforce.
+A personal IT support lab exploring incident management, technical troubleshooting, proactive infrastructure monitoring, and AI-assisted workflows for a fictional remote workforce.
 
-**Project status:** Active learning project · Documentation snapshot · Synthetic data only
+**Status:** Active learning portfolio · Synthetic data only · No production deployment
 
-## Project overview
-An AI-assisted Python prototype uses SQLite for ticket storage, deterministic classification, optional Ollama summaries, technician review and explicit export to a Jira Service Management sandbox. The project explores the workflow of a Tier 1 support technician without using production or employer data.
+## Projects
 
-## Portfolio highlights
+| Project | Focus | Current status |
+|---|---|---|
+| [01 — AI-Assisted Enterprise IT Service Desk](#project-01--ai-assisted-enterprise-it-service-desk) | Reactive support, incident triage, Jira integration | Documentation published; local Jira export partially validated |
+| [02 — Proactive IT Infrastructure Monitoring & Intelligent Incident Detection](projects/infrastructure-monitoring/README.md) | Proactive monitoring, fault correlation, alert lifecycle | Runnable AI-assisted v0.1 scaffold; build-environment tests passed; personal validation pending |
+
+## Project 01 — AI-Assisted Enterprise IT Service Desk
+
+An AI-assisted Python prototype uses SQLite for ticket storage, deterministic classification, optional Ollama summaries, technician review and explicit export to a Jira Service Management sandbox. This repository contains the curated documentation snapshot; runnable Project 01 source and raw benchmark files are not yet published.
+
 | Area | Evidence |
 |---|---|
 | System architecture | [System design](docs/system-design.md) |
@@ -18,10 +25,14 @@ An AI-assisted Python prototype uses SQLite for ticket storage, deterministic cl
 | Project management | [Milestones](docs/milestones.md) |
 | Incident documentation | [Reusable incident report](templates/incident-report.md) |
 
-## Current findings
-A Python HTTPS certificate validation error was encountered during Jira integration testing. After troubleshooting, a new ticket appeared to export successfully, while a previous ticket still failed. The case study records the known evidence and follow-up tests without claiming full resolution.
+A Python HTTPS certificate validation error was encountered during Jira integration testing. After troubleshooting, a new ticket appeared to export successfully, while a previous ticket still failed. The case study records known evidence and follow-up tests without claiming full resolution.
+
+## Project 02 — Infrastructure monitoring
+
+The [monitoring lab](projects/infrastructure-monitoring/README.md) includes runnable Python source, seven passing unit tests in the build environment, synthetic failure scenarios, incident correlation, a local metrics endpoint, and optional Prometheus/Alertmanager/Grafana setup examples. The [test evidence](projects/infrastructure-monitoring/evidence/test-results.md) and [operator runbook](projects/infrastructure-monitoring/runbook.md) describe reproducible verification and limitations. Connecting its incidents to Project 01 is a future milestone, not a completed integration.
 
 ## Scope and transparency
-The original scaffold and improvements were AI-assisted. This repository currently contains a curated documentation snapshot, not the runnable application source or raw benchmark files. Build-environment tests and personal observations must not be confused with independently reproduced results. No production deployment or verified business savings are claimed.
 
-The lab is intended for safe practice with synthetic data. Credentials, ticket databases, raw logs and private information are excluded.
+Both original scaffolds and documentation were AI-assisted. Build-environment tests and operator observations are distinct from independently reproduced results. The portfolio tracks actual personal practice and proposed next steps rather than claiming unsupported production deployments, measured business savings or completed integrations.
+
+Credentials, ticket databases, raw logs and private information are excluded.
